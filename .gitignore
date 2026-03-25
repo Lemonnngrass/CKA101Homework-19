@@ -1,0 +1,9 @@
+.classpath
+.project
+.settings/
+bin/
+.DS_Store
+
+#如為資料夾,後面要加/
+#Mac存在隱藏檔案.DS_Store,Mac看不到,Windows看的到
+
