@@ -11,12 +11,12 @@ public class Interest {
 		int PV = 1500000, n = 10;
 		double i = 0.02, FV=0.0;
 		
+		//計算複利
 		for(int j = 1; j <= n; j++) {
 			FV = PV * Math.pow((1 + i),j);
-//			System.out.println(FV);
 		}
 		
-		System.out.println(FV);
+		System.out.println("本金加利息: " + FV);
 	}
 
 }
